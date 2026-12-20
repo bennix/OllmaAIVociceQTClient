@@ -1,6 +1,6 @@
 
 
-> **License / 许可:** Original code authored by bennix: **GPL-3.0-only**.
+> **License / 许可:** Original code authored by bennix: **MITNC-1.0**.
 > Upstream and third-party material retain their original terms and notices.
 > See [LICENSE](LICENSE) and [LICENSING.md](LICENSING.md) for the current licensing scope.
 
@@ -53,7 +53,7 @@ This project is an AI Voice Assistant that allows users to record their voice an
 
 
 ### License
-Original code authored by bennix is licensed under GPL-3.0-only - see the [LICENSE](LICENSE) file for details.
+Original code authored by bennix is licensed under MITNC-1.0 - see the [LICENSE](LICENSE) file for details.
 
 ---
 
@@ -102,7 +102,7 @@ Original code authored by bennix is licensed under GPL-3.0-only - see the [LICEN
 
 
 ### 许可证
-此项目是根据MIT许可证授权的
+[MITNC-1.0](LICENSE) · [Scope / 许可范围](LICENSING.md)
 
 ## Official distribution territory and assumption of risk
 
